@@ -1,10 +1,84 @@
 import './style.css'
 
 
+const slides = document.querySelectorAll('.slide')
+const btnContainer = document.querySelector('.btn-container')
 
+generateSlideBtns(slides, btnContainer, 'index')
 
+let btn = document.querySelectorAll('.btn')
 
+// btnContainer.addEventListener('click', (event) => clickBtn(event, slides, btn, 'index'))
+btnContainer.addEventListener('click', (event) => {
+  clickBtn(event, slides, btn, 'index');
+});
+// debugger
 
+// ============================= GLOBAL FUNCTIONS =============================
+
+// slides.forEach(function (slide, index) {
+//     slide.style.left = `${index * 100}%`
+//     // slide.style.transform = `translateX(${index * 100}%)`
+//     // slide.style.position = 'absolute'
+// })
+
+function generateSlideBtns(slides = [], btnContainer, key = 'index') {
+  let result = ''     // по началу мы имеем пустой result
+
+  for (let i = 0; i < slides.length; i++) {       // длина наших слайдов 3, если i меньше длины слайдов выполнить код ниже
+    result += `<div class="btn" data-${key}="${i}">
+                  <div class="btn-main"></div> 
+                  <div class="btn-shadow"></div> 
+               </div>`      // если условие сверху выполяются, в result добавляется html: конетейнер "dot" с data-set(key) и индекс
+    // фунция выполняется несколько раз пока условие не будет равна false
+  }
+  btnContainer.innerHTML = result        //  потом мы пихаем в контейнер dots все содержимое переменной result 
+  // и все содержимое по сути добавится в html, но в браузере
+}
+
+// function clickBtn(e, slides, btns, key = 'index') {
+//   // debugger
+//     if (e.target.classList.contains('btn')) {
+//       // debugger
+//         const index = Number(e.target.dataset[key])
+//         // debugger
+//         slides.forEach(function (slide, slideIndex) {
+//             slide.style.left = `${(slideIndex - index) * 100}%`    // це старая функция
+//             // debugger
+//         })
+//         // debugger
+//         btns.forEach(function (btn) {
+//             btn.classList.remove('active')
+//         });
+
+//         e.target.classList.add('active')
+//     }
+//     // debugger
+// }
+
+function clickBtn(e, slides, btns, key = 'index') {
+  // debugger
+  const target = e.target.closest('.btn')
+  // debugger
+  if (!target) return
+  // debugger
+  const index = Number(target.dataset[key])
+  // debugger
+  slides.forEach(function (slide, slideIndex) {
+    // debugger
+    slide.style.transform = `translateX(${slideIndex * 100}%`;
+    // debugger
+  })
+
+  // debugger
+  btns.forEach(function (btn) {
+    btn.classList.remove('active')
+    // debugger
+  })
+
+  target.classList.add('active')
+  // debugger
+}
 
 
 
