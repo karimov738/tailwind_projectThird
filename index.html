@@ -562,7 +562,7 @@
 
     <!-- slider buttons (це временна хуйня) -->
     <div class="btn-container flex gap-3 justify-center">
-      
+
     </div>
   </section>
 
@@ -703,47 +703,85 @@
 
   <!--=================== LOGO SECTION ===================-->
 
-  <section class="max-w-[1340px] mx-auto pt-33 px-4">
+  <section class="max-w-[1340px] mx-auto pt-33 max-lg:pt-27 max-md:pt-20 max-sm:pt-16 max-[500px]:!pt-12 max-[400px]:!pt-7 px-4">
     <!-- content  border-b-1 border-[#555555]-->
-    <div class="grid grid-cols-4 max-md:grid-cols-2 max-md:grid-rows-2 justify-between items-center px-15">
+
+    <!-- GROUP ALFA -->
+    <div
+      class="grid grid-cols-4 max-md:grid-cols-2 max-md:grid-rows-2 justify-between items-center px-15 max-md:hidden">
       <!-- skool vr -->
-      <div class="">
+      <div class="max-md:hidden">
         <img class="w-48 max-lg:w-34" src="logo/Hairs=off, More hair=off, mask=off.svg" alt="">
       </div>
       <!-- udemy -->
-      <div>
+      <div class="max-md:hidden">
         <img class="w-48 max-lg:w-34" src="logo/eLearning=Udemy.png" alt="">
       </div>
       <!-- oculus -->
-      <div>
+      <div class="max-md:hidden">
         <img class="w-48 max-lg:w-34" src="logo/eLearning=Oculus.png" alt="">
       </div>
       <!-- microsoft -->
-      <div>
+      <div class="max-md:hidden">
         <img class="w-48 max-lg:w-34" src="logo/eLearning=Microsoft.png" alt="">
       </div>
     </div>
-    <hr class="my-33">
+
+    <!-- GROUP BETA -->
+    <div class="hidden max-md:flex flex-col items-center gap-10 max-[500px]:!gap-7">
+      <!-- kampfgruppe Udemy -->
+      <div class="flex justify-between items-center w-[60%]">
+        <!-- udemy -->
+        <div class="">
+          <img class="w-48 max-lg:w-34 max-sm:w-30 max-[500px]:!w-24 max-[400px]:!w-20" src="logo/eLearning=Udemy.png" alt="">
+        </div>
+        <!-- oculus -->
+        <div class="">
+          <img class="w-48 max-lg:w-34 max-sm:w-30 max-[500px]:!w-24 max-[400px]:!w-20" src="logo/eLearning=Oculus.png" alt="">
+        </div>
+      </div>
+
+      <!-- kampfgruppe Skool -->
+      <div class="flex justify-between items-center w-[71%]">
+        <!-- skool vr -->
+        <div class="">
+          <img class="w-48 max-lg:w-34 max-sm:w-30 max-[500px]:!w-24 max-[400px]:!w-20" src="logo/Hairs=off, More hair=off, mask=off.svg" alt="">
+        </div>
+        <!-- microsoft -->
+        <div class="">
+          <img class="w-48 max-lg:w-34 max-sm:w-30 max-[500px]:!w-24 max-[400px]:!w-20" src="logo/eLearning=Microsoft.png" alt="">
+        </div>
+      </div>
+
+    </div>
+    <hr class="mt-33 max-lg:mt-27 max-md:mt-20 max-sm:mt-16 max-[500px]:!mt-12 max-[400px]:!mt-7">
   </section>
 
   <!--=================== SUBSCRIBE FORM ===================-->
 
-  <section class="max-w-[1340px] mx-auto py-32 bg-[#FEDC98] mt-21">
-    <!-- content -->
-    <div class="flex justify-between items-center px-15">
-      <!-- left header -->
-      <div class="text-[64px] font-bold w-[45%]">
-        <span>Subscribe for
-          Offer Updates
-        </span>
-      </div>
+  <section class="max-w-[1340px] mx-auto mt-21 max-lg:mt-17 max-md:mt-12 max-[560px]:!mt-8 max-[450px]:!mt-5 px-4">
+    <!-- bg -->
+    <div class="bg-[#FEDC98] py-32 max-lg:py-25 max-sm:py-18 max-[560px]:!py-12 max-[560px]:!py-10">
+      <!-- content -->
+      <div class="flex max-md:flex-col justify-between items-center gap-8 max-lg:gap-4 max-md:gap-6 px-11">
+        <!-- left header -->
+        <div
+          class="text-[64px] max-xl:text-[54px] max-lg:text-4xl max-sm:text-3xl max-[560px]:!text-[26px] max-[450px]:!text-2xl max-[360px]:!text-xl font-bold w-[45%] max-md:w-auto">
+          <span>Subscribe for <br>
+            Offer Updates
+          </span>
+        </div>
 
-      <!-- email form -->
-      <form class="relative bg-white border-2 w- h-22 pl-6 pr-3 flex items-center gap-3">
-        <input class="bg-white text-xl h-1/2" type="email" placeholder="Enter You'r Email">
-        <a class="bg-[#00D1FF] font-sans font-medium text-xl text-white border-2 border-black py-4 px-15"
-          href="#">Enroll Now</a>
-      </form>
+        <!-- email form -->
+        <form
+          class="relative bg-white border-2 w-123 max-lg:w-115 max-md:w-full flex justify-between h-22 max-lg:h-18 max-sm:h-14 max-[450px]:!h-12 pr-3 max-lg:pr-2 max-[440px]:!pl-1 flex items-center gap-3 max-lg:gap-2 max-[440px]:!gap-0">
+          <input
+            class="bg-white outline-none pl-6 max-lg:pl-4 max-[450px]:!pl-2 text-xl max-xl:text-lg max-lg:text-base max-sm:text-xs max-[450px]:!text-[10px] max-[360px]:!text-[8px] h-full"
+            type="email" placeholder="Enter You'r Email">
+          <a class="bg-[#00D1FF] font-sans font-medium text-xl max-xl:text-lg max-lg:text-base max-sm:text-xs max-[450px]:!text-[10px] max-[360px]:!text-[8px] text-white border-2 border-black py-4 max-lg:py-3 max-sm:py-2 px-15 max-lg:px-12 max-[560px]:!px-8 max-[450px]:!px-5 max-[360px]:!px-4"
+            href="#">Enroll Now</a>
+        </form>
+      </div>
     </div>
   </section>
 

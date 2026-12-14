@@ -66,7 +66,7 @@ function clickBtn(e, slides, btns, key = 'index') {
   // debugger
   slides.forEach(function (slide, slideIndex) {
     // debugger
-    slide.style.transform = `translateX(${slideIndex * 100}%`;
+    slide.style.transform = `translateX(${(slideIndex - index) * 50}%`;
     // debugger
   })
 
