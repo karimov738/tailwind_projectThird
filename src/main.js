@@ -27,7 +27,7 @@ btnS[0].classList.add('active')
 
 slides.forEach(function (slide, index) {
     slide.style.left = `${index * 33.33}%`
-    // slide.style.position = 'absolute'
+    slide.style.position = 'absolute'
 })
 
 grSlides.forEach(function (slide, index) {

@@ -84,6 +84,14 @@
   border: 1px solid #000;
 }
 
+@media (max-width: 768px) {
+  .btn-single .btn-shadow, .btn-single .btn-main {
+    width: 20px;
+    height: 20px;
+    right: 6px;
+  }
+}
+
 
 
 
