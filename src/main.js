@@ -2,27 +2,54 @@ import './style.css'
 
 
 const slides = document.querySelectorAll('.slide')
+const grSlides = document.querySelectorAll('.grSlide')
 const btnContainer = document.querySelector('.btn-container')
+const btnContainerGr = document.querySelector('.btn-container-group')
 
-generateSlideBtns(slides, btnContainer, 'index')
+
+// function windowResize(width){
+//   if(window.innerWidth < width){
+//     generateSlideBtns(slides, btnContainer, 'index')
+//   }
+// }
+
+// window.onresize = function(){
+//   windowResize(slides, 768)
+// }
+
+generateSlideBtns(grSlides, btnContainerGr, 'index')
+generateSlideBtnsSingle(slides, btnContainer, 's-index')
 
 let btn = document.querySelectorAll('.btn')
+btn[0].classList.add('active')
+let btnS = document.querySelectorAll('.btn-single')
+btnS[0].classList.add('active')
 
-// btnContainer.addEventListener('click', (event) => clickBtn(event, slides, btn, 'index'))
+slides.forEach(function (slide, index) {
+    slide.style.left = `${index * 33.33}%`
+    // slide.style.position = 'absolute'
+})
+
+grSlides.forEach(function (slide, index) {
+    slide.style.left = `${index * 100}%`
+})
+
+btnContainerGr.addEventListener('click', (event) => {
+  clickBtnGroup(event, grSlides, btn, 'index')
+})
+
+// debugger
+// btnContainer.addEventListener('click', (event) => clickBtn(event, slides, btn, 'index')) це старый вызов
 btnContainer.addEventListener('click', (event) => {
-  clickBtn(event, slides, btn, 'index');
-});
+  // debugger
+  clickBtnSingleSS(event, slides, btnS, 'sIndex')
+  // debugger
+})
 // debugger
 
 // ============================= GLOBAL FUNCTIONS =============================
 
-// slides.forEach(function (slide, index) {
-//     slide.style.left = `${index * 100}%`
-//     // slide.style.transform = `translateX(${index * 100}%)`
-//     // slide.style.position = 'absolute'
-// })
-
-function generateSlideBtns(slides = [], btnContainer, key = 'index') {
+function generateSlideBtns(slides = [], btnContainer, key) {
   let result = ''     // по началу мы имеем пустой result
 
   for (let i = 0; i < slides.length; i++) {       // длина наших слайдов 3, если i меньше длины слайдов выполнить код ниже
@@ -35,6 +62,88 @@ function generateSlideBtns(slides = [], btnContainer, key = 'index') {
   btnContainer.innerHTML = result        //  потом мы пихаем в контейнер dots все содержимое переменной result 
   // и все содержимое по сути добавится в html, но в браузере
 }
+
+function generateSlideBtnsSingle(slides = [], btnContainer, key) {
+  let result = ''     // по началу мы имеем пустой result
+
+  for (let i = 0; i < slides.length; i++) {       // длина наших слайдов 3, если i меньше длины слайдов выполнить код ниже
+    result += `<div class="btn-single" data-${key}="${i}">
+                  <div class="btn-main"></div> 
+                  <div class="btn-shadow"></div> 
+               </div>`      // если условие сверху выполяются, в result добавляется html: конетейнер "dot" с data-set(key) и индекс
+    // фунция выполняется несколько раз пока условие не будет равна false
+  }
+  btnContainer.innerHTML = result        //  потом мы пихаем в контейнер dots все содержимое переменной result 
+  // и все содержимое по сути добавится в html, но в браузере
+}
+
+function clickBtnGroup(e, slides, btns, key = 'index') {
+  const target = e.target.closest('.btn')
+  if (!target) return
+  // debugger
+  const index = Number(target.dataset[key])
+  slides.forEach(function (slide, slideIndex) {
+    // slide.style.transform = `translateX(${(slideIndex - index) * 100}%`
+    slide.style.left = `${(slideIndex - index) * 100}%`
+    slide.style.position = 'absolute'
+    // debugger
+  })
+
+  btns.forEach(function (btn) {
+    btn.classList.remove('active')
+  })
+
+  target.classList.add('active')
+}
+
+function clickBtnSingleSS(e, slides, btns, key = 'index') {
+  const target = e.target.closest('.btn-single')
+  if (!target) return
+  // debugger
+  const index = Number(target.dataset[key])
+  slides.forEach(function (slide, slideIndex) {
+    slide.style.left = `${(slideIndex - index) * 33.3}%`
+    slide.style.position = 'absolute'
+    // slide.style.transform = `translateX(${(slideIndex - index) * 100}%)`
+    // debugger
+  })
+
+  btns.forEach(function (btn) {
+    btn.classList.remove('active')
+  })
+
+  target.classList.add('active')
+}
+
+// function sSlider(slides, width){
+
+// }
+
+
+// function clickBtnSingle(e, slides, btns, key = 'index') {
+//   const target = e.target.closest('.btn')
+//   if (!target) return
+//   // debugger
+//   const index = Number(target.dataset[key])
+//   slides.forEach(function (slide, slideIndex) {
+//     // slide.style.transform = `translateX(${(slideIndex - index) * 100}%`
+//     slide.style.left = `${(slideIndex - index) * 33.3}%`
+//     // debugger
+//   })
+
+//   btns.forEach(function (btn) {
+//     btn.classList.remove('active')
+//   })
+
+//   target.classList.add('active')
+// }
+
+
+
+
+
+
+
 
 // function clickBtn(e, slides, btns, key = 'index') {
 //   // debugger
@@ -55,44 +164,6 @@ function generateSlideBtns(slides = [], btnContainer, key = 'index') {
 //     }
 //     // debugger
 // }
-
-function clickBtn(e, slides, btns, key = 'index') {
-  // debugger
-  const target = e.target.closest('.btn')
-  // debugger
-  if (!target) return
-  // debugger
-  const index = Number(target.dataset[key])
-  // debugger
-  slides.forEach(function (slide, slideIndex) {
-    // debugger
-    slide.style.transform = `translateX(${(slideIndex - index) * 50}%`;
-    // debugger
-  })
-
-  // debugger
-  btns.forEach(function (btn) {
-    btn.classList.remove('active')
-    // debugger
-  })
-
-  target.classList.add('active')
-  // debugger
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 

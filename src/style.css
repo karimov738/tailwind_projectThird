@@ -52,24 +52,28 @@
   font-display: swap;
 }
 
-.active{
-  background-color: red;
+.active .btn-main{
+  background-color: black !important;
 }
 
-.btn {
+.active .btn-shadow{
+  background-color: #EBEBEB !important;
+}
+
+.btn, .btn-single {
   position: relative;
   cursor: pointer;
   width: 29px;
   height: 29px;
 }
 
-.btn .btn-main {
+.btn .btn-main, .btn-single .btn-main {
   background: #EBEBEB;
   width: 28px;
   height: 28px;
 }
 
-.btn .btn-shadow {
+.btn .btn-shadow, .btn-single .btn-shadow {
   position: absolute;
   background-color: #000;
   width: 28px;
@@ -77,6 +81,7 @@
   top: 2px;
   right: -2px;
   z-index: -1;
+  border: 1px solid #000;
 }
 
 
