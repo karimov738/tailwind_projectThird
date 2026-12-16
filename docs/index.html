@@ -6,8 +6,8 @@
   <link rel="icon" type="image/svg+xml" href="/tailwind_projectThird/favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>third-tailwind-practice</title>
-  <script type="module" crossorigin src="/tailwind_projectThird/assets/index-DVaKp5aE.js"></script>
-  <link rel="stylesheet" crossorigin href="/tailwind_projectThird/assets/index-DUxPlTLH.css">
+  <script type="module" crossorigin src="/tailwind_projectThird/assets/index-DIC-X2nr.js"></script>
+  <link rel="stylesheet" crossorigin href="/tailwind_projectThird/assets/index-Bpyun0p-.css">
 </head>
 
 <body class="font-[Aeonik]">
@@ -22,7 +22,7 @@
       <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEUAAAAOCAYAAAB5EtGGAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAOdEVYdFNvZnR3YXJlAEZpZ21hnrGWYwAAAhFJREFUeAHtlr9LI0EUx78Tkgt3zXlYH+zV19yRQziy4I9YKljZuv4Famvj2ljrX2BstbGwNKiwQRADWlhnxTqYStRgxvecF12jq4mjLoIf+LKzM7Mz+747M/uATx6g8AFx3aFRpVJDWutvsEQpddZsYrdc3ly9rYMFruv+UCr7k8taX5wEQXD6zCM9pDFSP2mA5Eh9nXRAWiFtk8K4AfL54XGa7ev5eX2tUqmcwZK+vkJvJoMRpVALgtIG16VgQaOR/fJYOYYpUpW0TPJwZwjDZg1IG/eZixsklcL/RgMbZMgR3Wpb7e2V9tlgWjGF2znQHVUZrNrdYzfBLsIEz6tiiTRJ+isalLpQ+vsyR0/7QLxlKJAa7ptqg8MrLroVuzXFabt2yrFcOfBfMEEzYyIHxjRum4Exro4EyOcLC+kn2j2YL8zwVy3i5fikdZhzg7fGNB5ZBTLHvPRNxBg6W3qjpngwXyyEeTkn0ubAngOZw5d7Dnhbyn9kDk/uJ5EgUVOWI+Ui3oYiTPBsyGJbG2+jCZjtkxhao5bG++PLdQtmhfA24lXEh+06EqZcLs1a/ZIt2cHduXKIDs8PTrZyuRz/KUK8DiHnKjxuqyJqShhzjW3LZC4uWx2i5Q7xYQ5VTti8Th+iX2cpm/0+ToH8g0k+rUQG/06n9WizebXbmuNDpvmc1XIS91ppPhvdymY/ieEaMQmxW0T2WS0AAAAASUVORK5CYII=" alt="">
     </div>
     <!-- BACKGROUND WAVES -->
-    <div class="absolute opacity-70 -z-1">
+    <div class="absolute opacity-70 -z-[1] max-md:scale-[4] max-md:-bottom-70">
       <img class="" src="/tailwind_projectThird/assets/bg_waves-DUu4LYSp.svg" alt="">
     </div>
     <!-- SHARED CONTAINER -->
@@ -43,13 +43,13 @@
           </div>
         </div>
         <!-- nav-button -->
-        <div class="relative max-lg:absolute max-lg:-bottom-30 max-lg:flex max-lg:w-[80%] w-[223px] h-[78px]">
+        <div class="relative max-lg:absolute max-lg:-bottom-30 max-lg:flex max-lg:w-[80%] w-[223px] h-[78px] cursor-pointer">
           <!-- button -->
-          <div class="bg-[#010101] max-lg:w-full w-54 h-18 text-center text-xl font-bold">
-            <a class="h-full text-white py-6 block" href="#">Register</a>
+          <div class="bg-[#010101] max-lg:w-[95%] w-54 h-18 max-md:h-15 max-[420px]:!h-13 text-center text-xl max-md:text-base max-[560px]:!text-sm max-[420px]:!text-[10px] font-bold">
+            <a class="h-full text-white py-6 max-md:py-5 block" href="#">Register</a>
           </div>
           <!-- shadow -->
-          <div class="absolute max-lg:w-full border-black z-1 w-54 h-18 border-1 top-1 -left-1 -z-1"></div>
+          <div class="absolute max-lg:w-[95%] border-black z-1 w-54 h-18 max-md:h-15 max-[420px]:!h-13 border-1 top-1 -left-1 max-lg:-left-2 -z-1"></div>
         </div>
       </nav>
 
@@ -148,11 +148,14 @@
 
   <!--=================== CLASSROOM SECTION ===================-->
 
-  <section class="flex bg-yellow-500/10">
+  <section class="flex bg-yellow-500/10 relative">
+    <!-- <div class="absolute hidden max-md:flex top-0 right-0 ">
+      <img src="icons/classroom_Mask_Group.png" alt="">
+    </div> -->
     <!-- CLASSROM CONTENT -->
     <div class="flex max-md:flex-col justify-between gap-10 max-w-[1340px] mx-auto px-5">
       <!-- left-content -->
-      <div class="flex flex-col gap-7 w-[37%] max-md:w-full max-md:gap-0 pt-19 shrink-0 relative">
+      <div class="flex flex-col gap-7 w-[37%] max-md:w-full max-md:gap-0 pt-19 max-lg:pt-11 shrink-0 relative">
         <!-- header -->
         <div
           class="text-[64px]/[120%] max-xl:text-[54px] max-lg:text-[40px] max-md:text-[32px] font-bold max-md:hidden">
@@ -201,20 +204,20 @@
         </div>
         <!-- button -->
         <div
-          class="relative w-[223px] h-[78px] mt-5 max-md:w-[90%] max-md:flex max-md:justify-center max-md:absolute max-md:-bottom-[110px] max-md:translate-x-[6%]">
+          class="relative w-[223px] h-[78px] max-md:w-[90%] max-md:flex max-md:justify-center max-md:absolute max-md:-bottom-[110px] max-md:translate-x-[6%]">
           <!-- button -->
-          <div class="bg-white w-54 h-18 text-center border-1 font-bold text-xl max-md:w-full">
-            <a class="h-full py-6 block" href="#">Get Started</a>
+          <div class="bg-white w-54 h-18 max-md:h-15 max-[420px]:!h-13 text-center border-1 font-bold text-xl max-md:text-base max-[560px]:!text-sm max-[420px]:!text-[10px] max-md:w-full">
+            <a class="h-full py-6 max-md:py-5 block" href="#">Get Started</a>
           </div>
           <!-- shadow -->
           <div
-            class="absolute bg-[#00D1FF] w-54 h-18 border-1 top-1 -left-1 -z-1 max-md:w-full max-md:bottom-[3px] max-md:-left-[10px]">
+            class="absolute bg-[#00D1FF] w-54 h-18 max-md:h-15 max-[420px]:!h-13 border-1 top-1 -left-1 -z-1 max-md:w-full max-md:bottom-[3px] max-md:-left-[10px]">
           </div>
         </div>
       </div>
 
       <!-- right content -->
-      <div class="grid grid-cols-2 grid-rows-2 gap-10 max-[540px]:gap-3 py-30">
+      <div class="grid grid-cols-2 grid-rows-2 gap-10 max-[540px]:gap-3 py-30 max-lg:py-20 max-md:py-15">
 
         <!-- square 1 -->
         <div
@@ -306,7 +309,7 @@
 
   <!--=================== BENEFITS ===================-->
 
-  <section class="max-w-[1340px] mx-auto flex flex-col gap-23 py-15 px-5 max-md:px-0">
+  <section class="max-w-[1340px] mx-auto flex flex-col gap-23 max-md:gap-12 py-15 max-lg:py-12 max-md:py-10 max-sm:py-9 px-5 max-md:px-0">
     <!-- HEADER -->
     <div class="flex justify-center">
       <div
@@ -330,7 +333,7 @@
     </div>
 
     <!-- CARDS -->
-    <div class="flex relative h-150 overflow-hidden relative">
+    <div class="flex relative h-150 max-lg:h-130 max-[500px]:!h-95 max-[420px]:!h-75 overflow-x-hidden relative">
 
       <!-- CARD GROUP 1  max-md:left-[-15%] max-md:w-[110%]-->
       <div class="grSlide absolute w-full transition-all duration-300 ease-in-out max-md:!left-[-30%] max-md:w-[160%]">
@@ -467,6 +470,7 @@
             </div>
           </div>
 
+          
           
         </div>
 
@@ -760,7 +764,7 @@
     </div>
 
     <!-- KAMPFGUPPE singleSLIDER (це временна хуйня) -->
-    <div class="hidden btn-container max-md:flex gap-3 justify-center max-md:flex">
+    <div class="hidden btn-container max-md:flex gap-3 max-md:gap-2 justify-center max-md:flex">
 
       <!-- <div class="btn relative cursor-pointer w-[29px] h-[29px]" data-index="0">
         <div class="btn-main bg-[#EBEBEB] w-7 h-7"></div>
@@ -848,38 +852,16 @@
       <div>
         <div class="">
           <img
-            class="absolute -scale-x-100 max-[900px]:!h-70 max-md:!h-55 max-[540px]:!h-65 right-[10%] bottom-0 h-120 max-xl:h-111 max-lg:h-95 max-[480px]:!h-40  max-xl:right-0"
+            class="absolute z-3 -scale-x-100 max-[900px]:!h-70 max-md:!h-55 max-[540px]:!h-65 right-[10%] bottom-0 h-120 max-xl:h-111 max-lg:h-95 max-[480px]:!h-40  max-xl:right-0"
             src="/tailwind_projectThird/assets/vr-guy_blueBG-ILqC7c1c.png" alt="">
           <img
-            class="absolute z-1 max-[900px]:!w-10 max-sm:!w-8 right-170 top-30 max-lg:top-25 max-[900px]:!top-43 max-sm:top-40 max-[540px]:!top-38 max-[470px]:!top-48 max-[480px]:!top-45 max-xl:right-128 max-lg:right-108 max-[900px]:!right-78 max-md:!right-61 max-[540px]:!right-50 max-[470px]:!right-43"
+            class="absolute z-2 max-[900px]:!w-10 max-sm:!w-8 right-170 top-30 max-lg:top-25 max-[900px]:!top-43 max-sm:top-40 max-[540px]:!top-38 max-[470px]:!top-48 max-[480px]:!top-45 max-xl:right-128 max-lg:right-108 max-[900px]:!right-78 max-md:!right-61 max-[540px]:!right-50 max-[470px]:!right-43"
             src="data:image/svg+xml,%3csvg%20width='50'%20height='50'%20viewBox='0%200%2050%2050'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M50%2024.9822C40.1926%2025.8731%2034.5578%2026.6928%2031.0984%2029.4013C27.0328%2032.5731%2026.0699%2038.382%2025%2050C23.8944%2037.9544%2022.8959%2032.181%2018.4379%2029.0805C14.9786%2026.6572%209.37946%2025.8731%200%2025.0178C9.77176%2024.1269%2015.4422%2023.3072%2018.8659%2020.6344C22.9672%2017.4269%2023.9301%2011.6536%2025%200C25.9986%2010.727%2026.8902%2016.4647%2030.2068%2019.779C33.5235%2023.0934%2039.301%2024.02%2050%2024.9822Z'%20fill='%23FAFF1E'/%3e%3c/svg%3e" alt="">
+            <img class="absolute z-1 right-0 bottom-0 max-xl:w-135 max-lg:w-120 max-lg:h-90 max-[900px]:!w-60 max-[900px]:!h-60" src="/tailwind_projectThird/assets/bg_butterfly-ClpoKx64.png" alt="">
         </div>
       </div>
     </div>
 
-    <!-- bg_guy and fcking star -->
-    <!-- <div class="w-256 relative">
-      <img class="absolute left-[47%] top-[24%] z-2" src="icons/star_yellow.svg" alt="">
-      <img class="w-215 absolute right-30 bottom-0 -scale-x-100 z-1" src="images/vr-guy_blueBG.png" alt="">
-    </div> -->
-
-    <!-- <div class="absolute h-full">
-      <div class="w-256 h-full relative">
-        <img class="absolute left-[47%] top-[24%] z-2" src="icons/star_yellow.svg" alt="">
-        <img class="w-215 absolute right-30 bottom-0 -scale-x-100 z-1" src="images/vr-guy_blueBG.png" alt="">
-      </div>
-    </div> -->
-
-
-    <!-- bg vector -->
-    <!-- <div class="absolute right-0 -bottom-10">
-      <img src="icons/bg_frame.png" alt="">
-    </div> -->
-
-    <!-- <div class="absolute bottom-0 right-25 -scale-x-100">
-      <img src="icons/star_yellow.svg" alt="">
-      <img class="w-220" src="images/vr-guy_blueBG.png" alt="">
-    </div> -->
   </section>
 
   <!--=================== CREATIVE FUTURE ===================-->
@@ -1019,7 +1001,10 @@
 
   <!--=================== SUBSCRIBE FORM ===================-->
 
-  <section class="max-w-[1340px] mx-auto mt-21 max-lg:mt-17 max-md:mt-12 max-[560px]:!mt-8 max-[450px]:!mt-5 px-4">
+  <section class="max-w-[1340px] mx-auto mt-21 max-lg:mt-17 max-md:mt-12 max-[560px]:!mt-8 max-[450px]:!mt-5 px-4 relative">
+    <div class="absolute scale-[2] max-md:scale-[3] max-[400px]:!scale-[4]">
+      <img src="/tailwind_projectThird/assets/form_mask_group-BcNF3yFh.png" alt="">
+    </div>
     <!-- bg -->
     <div class="bg-[#FEDC98] py-32 max-lg:py-25 max-sm:py-18 max-[560px]:!py-12 max-[560px]:!py-10">
       <!-- content -->
